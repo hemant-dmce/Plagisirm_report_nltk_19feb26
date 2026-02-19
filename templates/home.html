@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Plagiarism Finder App</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Cambria", serif;
+            background: linear-gradient(to right, #dff9fb, #c7ecee);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .box {
+            width: 550px;
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0px 10px 25px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 45px;
+            margin-bottom: 30px;
+            color: #130f40;
+        }
+
+        label {
+            font-size: 25px;
+            font-weight: bold;
+            color: #30336b;
+        }
+
+        input[type="file"] {
+            margin-top: 10px;
+            margin-bottom: 20px;
+            font-size: 18px;
+            padding: 10px;
+            border: 2px solid #95afc0;
+            border-radius: 10px;
+            width: 90%;
+        }
+
+        input[type="submit"] {
+            background: #22a6b3;
+            color: white;
+            font-size: 25px;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        input[type="submit"]:hover {
+            background: #0984e3;
+            transform: scale(1.05);
+        }
+
+        h2 {
+            margin-top: 30px;
+            font-size: 28px;
+            color: green;
+            font-weight: bold;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="box">
+        <h1>📄 Plagiarism Finder</h1>
+
+        <form method="POST" enctype="multipart/form-data">
+
+            <label>Select First File</label><br>
+            <input type="file" name="f1" required><br>
+
+            <label>Select Second File</label><br>
+            <input type="file" name="f2" required><br><br>
+
+            <input type="submit" value="Check Similarity">
+
+        </form>
+
+        <h2>{{ msg }}</h2>
+    </div>
+
+</body>
+</html>
